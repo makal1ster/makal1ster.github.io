@@ -31,7 +31,7 @@
       'pager.sem3': 'Semester 3',
       'pager.sem4': 'Semester 4',
       'pager.sem5': 'Semester 5',
-      'footer.left': '© 2026 · makal1ster',
+      'footer.left': '© makal1ster, 2026',
       'footer.right': 'Academic achievements portfolio',
 
       'doc.index': 'makal1ster, About',
@@ -115,7 +115,7 @@
       'pager.sem3': 'Семестр 3',
       'pager.sem4': 'Семестр 4',
       'pager.sem5': 'Семестр 5',
-      'footer.left': '© 2026 · makal1ster',
+      'footer.left': '© makal1ster, 2026',
       'footer.right': 'Портфоліо навчальних досягнень',
 
       'doc.index': 'makal1ster, Про мене',
